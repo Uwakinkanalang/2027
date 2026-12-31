@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year 2027</title>
+<meta name="claude:search" content="A New Year greeting that opens like a paper card. The reader taps through a short note to four gift tiles marked 2, 0, 2 and 7, which hold a year recap, swipeable wishes, a tickable list and a full letter with a music box tune. Deep red background with cream zigzag paper. Also called a digital letter or e-card.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps:wght@400;700&family=Roboto+Mono:wght@500;700&family=Shantell+Sans:wght@400;600&family=Unbounded:wght@900&display=swap">
+<style>
+:root{color-scheme:light;--wine:#531517;--deep:#3b0c0e;--red:#7d1f22;--rose:#a8494a;--paper:#fbdcc3;--ink:#4a1214}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);font:500 16px/1.6 "Shantell Sans",system-ui,sans-serif;overflow-x:clip;background:var(--wine);
+ background-image:radial-gradient(ellipse 14px 18px at 12% 14%,#6b2426 98%,#0000),radial-gradient(circle 8px at 82% 9%,#672022 97%,#0000),radial-gradient(ellipse 18px 13px at 91% 38%,#642022 98%,#0000),radial-gradient(circle 10px at 6% 61%,#672022 97%,#0000),radial-gradient(ellipse 12px 17px at 72% 88%,#6b2426 98%,#0000),radial-gradient(circle 6px at 31% 94%,#6b2426 96%,#0000),radial-gradient(circle 7px at 48% 5%,#642022 96%,#0000);background-attachment:fixed}
+main{min-height:100%;display:grid;place-items:center;padding:max(24px,env(safe-area-inset-top,0px)) max(5vw,16px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(5vw,16px,env(safe-area-inset-left,0px))}
+section{width:100%;max-width:430px;display:grid;justify-items:center;gap:20px}
+section:focus{outline:0}
+.paper{width:100%;background:var(--paper);padding:48px 34px}
+h1,h2{font-family:"Oleo Script Swash Caps",Georgia,cursive;font-weight:700;line-height:1.05;margin:0;text-align:center;color:var(--red);text-wrap:balance}
+h2{font-size:46px}
+p{margin:0}
+.sub{display:flex;align-items:center;gap:12px;margin:8px 0 22px;font-size:15px;text-align:center;justify-content:center}
+.sub::before,.sub::after{content:"";height:1px;background:var(--ink);flex:1;max-width:44px}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 3px var(--deep)}
+.star{width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center}
+.star svg{width:28px}
+.star.light{background:var(--paper);color:var(--ink)}
+.star:active,.tile:active{transform:scale(.95)}
+/* opening */
+.slot{width:100%;height:24px;border-radius:12px;background:#7c3436;padding:8px 9px}
+.slot::after{content:"";display:block;height:8px;border-radius:4px;background:var(--deep)}
+.feed{width:calc(100% - 26px);overflow:hidden;margin-top:-32px}
+.feed .paper{animation:feed 2.6s cubic-bezier(.3,.1,.2,1) both;display:grid;justify-items:center;align-content:space-between;min-height:min(520px,74vh);padding:52px 30px 44px}
+.feed .paper.still{animation:none}
+@keyframes feed{from{transform:translateY(-100%)}to{transform:none}}
+.lettering{width:100%;max-width:310px}
+.lettering text{font-family:"Oleo Script Swash Caps",Georgia,cursive;font-weight:700;fill:var(--ink);text-anchor:middle}
+.lettering path{stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none}
+#note h2{font-size:42px;margin-bottom:22px}
+.type{font:500 16px/1.7 "Roboto Mono",ui-monospace,monospace}
+.type span{animation:in .4s both}
+@keyframes in{from{opacity:0}}
+.pop{animation:pop .5s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}}
+/* gifts */
+#gifts h2{font:900 46px/1 Unbounded,"Arial Black",sans-serif;letter-spacing:-.02em}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tile{aspect-ratio:1;border-radius:22px;background:linear-gradient(140deg,#a03c3d,#5a1214);box-shadow:7px 8px 0 #d9a893;color:var(--paper);display:grid;align-content:center;justify-items:center;gap:6px}
+.tile b{font:900 64px/1 Unbounded,"Arial Black",sans-serif}
+.tile i{font-style:normal;font-size:15px}
+.tile.seen i::after{content:" ♥"}
+/* recap */
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.stat{grid-column:span 3;background:var(--red);border-radius:14px;padding:9px;color:var(--paper);display:flex;flex-direction:column;text-align:center;font-size:14px;line-height:1.3;gap:8px}
+.stat.w{grid-column:span 6;background:#692023}
+.stat p{background:var(--paper);color:var(--ink);border-radius:8px;padding:12px 8px;font-size:16px;flex:1;display:grid;place-items:center}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:7px}
+.top div{background:var(--paper);color:var(--ink);padding:5px 2px 9px;font-size:13px;line-height:1.25}
+.top svg{display:block;width:calc(100% - 6px);height:72px;margin:0 3px 7px}
+/* wishes */
+.reel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.card{flex:0 0 100%;scroll-snap-align:center;padding:0 4px}
+.card>div{background:linear-gradient(var(--deep),var(--red));color:var(--paper);padding:10px;text-align:center}
+.card svg{display:block;width:100%}
+.card h3{font:700 27px/1.1 "Oleo Script Swash Caps",Georgia,cursive;margin:16px 0 6px}
+.card p{padding:0 8px 12px;min-height:3.9em;line-height:1.4}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.nav button{width:44px;height:44px;border-radius:50%;background:var(--red);color:var(--paper);display:grid;place-items:center}
+.nav svg{width:20px}
+.dots{display:flex;gap:8px}.dots i{width:11px;height:11px;border-radius:50%;background:#cf9384}.dots i.on{background:var(--red)}
+/* list */
+.list{display:grid;gap:10px}
+.list button{width:100%;min-height:46px;border-radius:23px;background:var(--red);color:var(--paper);padding:6px 8px 6px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left}
+.list button:nth-child(even){background:#692023}
+.list svg{width:30px;flex:none}
+.list circle{fill:none;stroke:var(--paper);stroke-width:2}.list path{stroke:none;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.list [aria-pressed=true] circle{fill:var(--paper)}.list [aria-pressed=true] path{stroke:var(--red)}
+#aside{min-height:3.2em;margin-top:14px;text-align:center}
+/* letter */
+#letter .paper{padding-inline:30px}
+#letter h2{font-size:42px}
+.player{width:100%;background:var(--red);border-radius:14px;padding:12px;color:var(--paper);display:flex;align-items:center;gap:16px;text-align:left;margin-bottom:26px}
+.player svg{width:92px;flex:none}
+.player strong{display:block;font:700 22px/1.15 "Oleo Script Swash Caps",Georgia,cursive}
+.on .disc{animation:spin 5s linear infinite;transform-origin:50px 50px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.body p{margin-bottom:1.35em;font:500 15px/1.75 "Roboto Mono",ui-monospace,monospace;overflow-wrap:break-word}
+.body p.big{font:700 clamp(24px,7.6vw,34px)/1.15 "Oleo Script Swash Caps",Georgia,cursive;color:var(--red);text-align:center;margin-block:1em}
+.sign{display:block;width:min(230px,80%);margin:4px 0 0 auto;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.sign .edge{stroke:var(--deep);stroke-width:40;--u:32}.sign .pen{stroke:#fff;stroke-width:16;--u:7}.sign .ul{stroke-width:var(--u)}
+@media(max-width:370px){.paper{padding-inline:24px}#gifts h2{font-size:38px}.tiles{gap:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="st" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8l3.1 6.5 7.1.9-5.2 4.9 1.3 7.1L12 17.7l-6.3 3.5L7 14.1 1.8 9.200l7.1-.9z"/></symbol></svg>
+<main>
+
+<section id="open" tabindex="-1">
+  <div class="slot"></div>
+  <div class="feed"><div class="paper">
+    <svg class="lettering" viewBox="0 0 310 330" role="img" aria-label="Happy New Year">
+      <path d="M155 4q3 25 24 28q-21 3-24 28q-3-25-24-28q21-3 24-28z" style="fill:var(--ink);stroke:none"/>
+      <path d="M112 22l-11-9M104 42l-15-2M198 22l11-9M206 42l15-2M40 168l-22-8M38 186l-26 0M42 204l-20 9M274 172l22-8M274 188l26 0M270 204l20 9"/>
+      <text x="155" y="136" font-size="98">Happy</text><text x="155" y="206" font-size="76">New</text><text x="155" y="286" font-size="104">Year</text>
+      <path d="M72 318c38-16 62 10 83 0s45-16 83 0"/>
+    </svg>
+    <button class="star" data-go="note" aria-label="Buksan ang note"><svg><use href="#st"/></svg></button>
+  </div></div>
+</section>
+
+<section id="note" tabindex="-1" hidden>
+  <div class="slot"></div>
+  <div class="feed"><div class="paper still">
+    <div><h2>Para sa'yo</h2><p class="type" id="typed">Before this year ends, gusto ko lang sabihin kung gaano ako kasaya at thankful na nakilala kita. ❤️</p></div>
+    <button class="star" data-go="gifts" aria-label="Tingnan ang mga regalo"><svg><use href="#st"/></svg></button>
+  </div></div>
+</section>
+
+<section id="gifts" tabindex="-1" hidden>
+  <div class="paper"><h2>GIFTS</h2><p class="sub">buksan mo isa-isa</p><div class="tiles" id="tiles"></div></div>
+</section>
+
+<section id="recap" tabindex="-1" hidden>
+  <div class="paper"><h2>Wrapped</h2><p class="sub">ang taon ko, kasama ka</p>
+    <div class="stats">
+      <div class="stat">Ikaw sa taon ko<p>Talagang naging special</p></div>
+      <div class="stat">Ako sa taon mo<p>Makulit at magulo kausap. HAHAHA!</p></div>
+      <div class="stat w">Pinaka-thankful ako sa<p>Pag-intindi mo sa akin</p></div>
+      <div class="stat w">Top three ko this year<div class="top">
+        <div><svg viewBox="0 0 80 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#a8494a" d="M0 0h80v80H0z"/><circle cx="40" cy="40" r="25" fill="#fbdcc3"/><path d="M26 34q5-7 10 0M44 34q5-7 10 0" fill="none" stroke="#4a1214" stroke-width="3.500" stroke-linecap="round"/><path d="M25 43h30q-3 16-15 16T25 43z" fill="#4a1214"/></svg>Laughs</div>
+        <div><svg viewBox="0 0 80 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#4a1214" d="M0 0h80v80H0z"/><path fill="#fbdcc3" d="M12 18h40a6 6 0 016 6v14a6 6 0 01-6 6H26l-10 9v-9h-4a6 6 0 01-6-6V24a6 6 0 016-6z"/><path fill="#c96d68" d="M34 38h34a6 6 0 016 6v12a6 6 0 01-6 6h-4v9l-10-9H34a6 6 0 01-6-6V44a6 6 0 016-6z"/></svg>Random conversations</div>
+        <div><svg viewBox="0 0 80 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#c96d68" d="M0 0h80v80H0z"/><circle cx="40" cy="38" r="24" fill="#fbdcc3"/><path d="M26 34l8-4M46 32h9M28 46q12 9 24 0" fill="none" stroke="#4a1214" stroke-width="3.500" stroke-linecap="round"/><path fill="#7d1f22" d="M36 50h11v9a5.500 5.500 0 01-11 0z"/></svg>Kulit moments</div>
+      </div></div>
+    </div>
+  </div>
+  <button class="star light" data-go="gifts" aria-label="Balik sa gifts"><svg><use href="#st"/></svg></button>
+</section>
+
+<section id="wishes" tabindex="-1" hidden>
+  <div class="paper"><h2>Wishes</h2><p class="sub">para sa bagong taon mo</p>
+    <div class="reel" id="reel" tabindex="0" aria-label="Mga wish, i-swipe"></div>
+    <div class="nav"><button id="prev" aria-label="Nakaraan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><div class="dots" id="dots"></div><button id="next" aria-label="Susunod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+  <button class="star light" data-go="gifts" aria-label="Balik sa gifts"><svg><use href="#st"/></svg></button>
+</section>
+
+<section id="more" tabindex="-1" hidden>
+  <div class="paper"><h2>More of us</h2><p class="sub">i-check natin sa 2027</p>
+    <div class="list" id="list"></div><p id="aside" aria-live="polite"></p>
+  </div>
+  <button class="star light" data-go="gifts" aria-label="Balik sa gifts"><svg><use href="#st"/></svg></button>
+</section>
+
+<section id="letter" tabindex="-1" hidden>
+  <div class="paper"><h2>Ang letter ko</h2><p class="sub">play the song and read</p>
+    <button class="player" id="play" aria-pressed="false">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><g class="disc"><circle cx="50" cy="50" r="48" fill="#2a0708"/><circle cx="50" cy="50" r="39" fill="none" stroke="#6b2426" stroke-width="1.500"/><circle cx="50" cy="50" r="31" fill="none" stroke="#6b2426" stroke-width="1.500"/><path d="M50 6a44 44 0 0131 13L64 36a20 20 0 00-14-6zM50 94a44 44 0 01-31-13l17-17a20 20 0 0014 6z" fill="#6b2426" opacity=".6"/><circle cx="50" cy="50" r="22" fill="#fbdcc3"/></g><path id="pi" fill="#7d1f22" d="M44 39l17 11-17 11z"/></svg>
+      <span><strong>Auld Lang Syne</strong><span id="ps">Tap to play</span></span>
+    </button>
+    <div class="body">
+<p>Before this year ends, gusto ko lang sabihin kung gaano ako kasaya at thankful na nakilala kita. ❤️</p>
+<p>Out of all the things that happened this year, isa ka sa mga taong talagang naging special sa akin. Thank you for the laughs, random conversations, kulit moments, and even the simplest things na siguro hindi mo napapansin, pero malaking bagay na para sa akin.</p>
+<p>Thank you rin sa pag-intindi sa akin, especially sa mga panahong ang kulit ko, ang gulo ko kausap, at minsan hindi ko rin maintindihan ang sarili ko. HAHAHA! I know I'm not perfect. May times na nakakainis ako, matigas ang ulo, or hindi ko masabi nang maayos kung ano talaga ang nararamdaman ko. But I hope you know how much I appreciate you and how happy I am to have you in my life.</p>
+<p>This year wasn't always easy. May mga moments na parang gusto na lang nating magpahinga sa lahat. But despite everything, I'm still grateful na naging parte ka ng taon ko.</p>
+<p>As we welcome another year, I wish you nothing but happiness, good health, success, and all the blessings you've been praying for. Sana matupad mo lahat ng pangarap mo, and I hope you never forget how deserving you are of good things.</p>
+<p>I don't know what the next year has in store for us, but I hope we get to share more memories together. More laughs, more late-night talks, more random kulit, more lambing, and hopefully less tampuhan. Although alam naman nating hindi mawawala 'yan. HAHAHA!</p>
+<p>I just want you to know na I'm genuinely happy that our paths crossed. Thank you for being you, and thank you for making this year a little more meaningful.</p>
+<p class="big">Happy New Year ❤️</p>
+<p>Whatever happens in the coming year, I hope we continue to be there for each other. Here's to more memories, more happiness, and more reasons to smile.</p>
+<p>Ingat ka palagi, okay? And please, huwag kang magsawa sa akin. Wala ka nang choice, kasama na 'yan sa package. HAHAHA! Mahalagang parte ka ng taon ko, and hopefully, marami pa tayong taon na pagsasaluhan. ❤️</p>
+<svg class="sign" viewBox="90 86 634 354" role="img" aria-label="Uwak, with a heart"><defs><g id="sg"><path d="M155 215C140 255 116 315 128 340C142 370 195 332 225 265C240 235 255 200 263 178C250 225 232 280 230 325"/><path d="M270 248C262 275 262 302 273 307C288 310 305 280 313 260C308 285 310 302 321 302C338 298 350 265 353 238"/><path d="M420 232C395 220 362 255 365 280C370 300 402 275 420 238C412 262 412 286 430 287"/><path d="M490 142C475 190 458 240 452 282M513 204C497 222 478 235 466 240C480 250 500 268 520 270"/><path d="M606 185C601 150 590 130 570 132C545 138 545 175 560 205C572 232 590 255 603 268C640 235 686 180 688 145C688 116 655 112 635 135C620 150 610 168 606 185"/><path class="ul" d="M226 406C330 350 470 304 630 301C480 316 350 358 232 408Z"/></g></defs><use href="#sg" class="edge"/><use href="#sg" class="pen"/></svg>
+    </div>
+  </div>
+  <button class="star light" data-go="gifts" aria-label="Balik sa gifts"><svg><use href="#st"/></svg></button>
+</section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id), all=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* zigzag paper edge */
+function cut(el){
+  const w=el.offsetWidth,h=el.offsetHeight;if(!w)return;
+  const nx=Math.round(w/24),ny=Math.round(h/24),d=11,p=[],j=i=>((i*37)%7)-3;
+  const add=(i,peak,dip)=>{if(i)p.push(peak);p.push(dip)}; /* corners stay notched */
+  for(let i=0;i<nx;i++)add(i,[i*w/nx+j(i),j(i+2)/2+2],[(i+.5)*w/nx,d]);
+  for(let i=0;i<ny;i++)add(i,[w-j(i)/2-2,i*h/ny],[w-d,(i+.5)*h/ny]);
+  for(let i=nx;i>0;i--)add(i<nx,[i*w/nx,h-j(i)/2-2],[(i-.5)*w/nx,h-d]);
+  for(let i=ny;i>0;i--)add(i<ny,[j(i+1)/2+2,i*h/ny],[d,(i-.5)*h/ny]);
+  el.style.clipPath='polygon('+p.map(q=>q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px').join()+')';
+}
+const paperWatch=new ResizeObserver(es=>es.forEach(e=>cut(e.target)));
+all('.paper').forEach(p=>paperWatch.observe(p));
+
+/* content */
+const gifts=[['2','Wrapped','recap'],['0','Wishes','wishes'],['2','More of us','more'],['7','Letter','letter']];
+$('tiles').innerHTML=gifts.map((g,i)=>`<button class="tile pop" style="animation-delay:${.12*i}s" data-go="${g[2]}" aria-label="Gift ${g[0]}: ${g[1]}"><b>${g[0]}</b><i>${g[1]}</i></button>`).join('');
+
+const ray=(n,r1,r2,x,y)=>Array.from({length:n},(_,i)=>{const a=i*2*Math.PI/n;return `M${(x+r1*Math.cos(a)).toFixed(1)} ${(y+r1*Math.sin(a)).toFixed(1)}L${(x+r2*Math.cos(a)).toFixed(1)} ${(y+r2*Math.sin(a)).toFixed(1)}`}).join('');
+const wishes=[
+ ['Happiness','I wish you nothing but happiness.',`<path fill="#d9827a" d="M0 0h300v210H0z"/><path d="${ray(16,66,92,150,140)}" stroke="#fbdcc3" stroke-width="7" stroke-linecap="round"/><circle cx="150" cy="140" r="54" fill="#fbdcc3"/><path fill="#a8494a" d="M0 150q80-45 160-8t140-14v82H0z"/><path fill="#6b1c1f" d="M0 184q90-44 180-10t120-6v42H0z"/>`],
+ ['Good health','I wish you good health. Ingat ka palagi, okay?',`<path fill="#fbdcc3" d="M0 0h300v210H0z"/><path fill="#e9b39f" d="M0 160h300v50H0z"/><path fill="#a8323a" d="M150 176C88 130 78 98 84 74c8-32 50-36 66-6 16-30 58-26 66 6 6 24-4 56-66 102z"/><path fill="#7d1f22" d="M150 176c62-46 72-78 66-102-3-12-11-20-21-24 8 44-14 86-61 113z"/><path d="M40 112h72l12-24 18 48 14-34 8 10h96" fill="none" stroke="#fff3e8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`],
+ ['Success','Sana matupad mo lahat ng pangarap mo.',`<path fill="#e9b39f" d="M0 0h300v210H0z"/><path fill="#cf8478" d="M0 210L74 92l54 70 40-44 132 92z"/><path fill="#7d1f22" d="M58 210L168 58l112 152z"/><path fill="#531517" d="M168 58l112 152H182l10-60z"/><path fill="#fff3e8" d="M168 58l-28 39 14-5 10 12 12-10 20 3z"/><path d="M168 60V18" stroke="#3b0c0e" stroke-width="4"/><path fill="#a8323a" d="M170 18l38 12-38 13z"/>`],
+ ['Blessings',"All the blessings you've been praying for.",`<path fill="#2e090b" d="M0 0h300v210H0z"/>${[[52,54,10],[108,28,6],[238,48,11],[190,82,6],[80,108,6],[262,112,6],[150,58,15]].map(s=>`<path fill="#fbdcc3" d="M${s[0]} ${s[1]-s[2]*1.6}q${s[2]*.2} ${s[2]*1.4} ${s[2]*1.6} ${s[2]*1.6}q${-s[2]*1.4} ${s[2]*.2} ${-s[2]*1.6} ${s[2]*1.6}q${-s[2]*.2} ${-s[2]*1.4} ${-s[2]*1.6} ${-s[2]*1.6}q${s[2]*1.4} ${-s[2]*.2} ${s[2]*1.6} ${-s[2]*1.6}z"/>`).join('')}<path fill="#7d1f22" d="M0 162q75-32 150-4t150-8v60H0z"/><path fill="#fbdcc3" d="M88 210v-32l24-20 24 20v32z"/><path fill="#c96d68" d="M80 180l32-28 32 28z"/><path fill="#7d1f22" d="M105 186h14v24h-14z"/>`],
+ ['Good things','I hope you never forget how deserving you are of good things.',`<path fill="#a8494a" d="M0 0h300v210H0z"/><path fill="#7d1f22" d="M0 168h300v42H0z"/><path fill="#fbdcc3" d="M86 100h128v84H86z"/><path fill="#e9b39f" d="M176 100h38v84h-38z"/><path fill="#fff3e8" d="M76 78h148v28H76z"/><path fill="#531517" d="M138 78h24v106h-24z"/><path d="M150 76c-52 4-58-44-28-42 18 2 26 22 28 42 2-20 10-40 28-42 30-2 24 46-28 42z" fill="none" stroke="#531517" stroke-width="10" stroke-linejoin="round"/>`]
+];
+$('reel').innerHTML=wishes.map(w=>`<div class="card"><div><svg viewBox="0 0 300 210" aria-hidden="true">${w[2]}</svg><h3>${w[0]}</h3><p>${w[1]}</p></div></div>`).join('');
+$('dots').innerHTML=wishes.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+const reel=$('reel');let at=0;
+const slide=n=>{at=Math.max(0,Math.min(wishes.length-1,n));reel.scrollTo({left:at*reel.clientWidth,behavior:still?'auto':'smooth'})};
+reel.addEventListener('scroll',()=>{const n=Math.round(reel.scrollLeft/reel.clientWidth)||0;[...$('dots').children].forEach((d,i)=>d.classList.toggle('on',i===n))});
+reel.addEventListener('scrollend',()=>{at=Math.round(reel.scrollLeft/reel.clientWidth)||0});
+const here=()=>Math.round(reel.scrollLeft/reel.clientWidth)||0;
+$('prev').onclick=()=>slide(here()-1);$('next').onclick=()=>slide(here()+1);
+addEventListener('keydown',e=>{if($('wishes').hidden)return;if(e.key==='ArrowLeft'){e.preventDefault();slide(here()-1)}if(e.key==='ArrowRight'){e.preventDefault();slide(here()+1)}});
+
+const more=['More memories together','More laughs','More late-night talks','More random kulit','More lambing','More happiness','More reasons to smile','Less tampuhan (hopefully)'];
+let done=[];try{done=JSON.parse(localStorage.getItem('ny27'))||[]}catch(e){}
+$('list').innerHTML=more.map((m,i)=>`<button id="m${i}" aria-pressed="${done.includes(i)}">${m}<svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12"/><path d="M9.500 15.500l4 4 7.500-9"/></svg></button>`).join('');
+more.forEach((_,i)=>$('m'+i).onclick=()=>{
+  const on=!done.includes(i);done=on?[...done,i]:done.filter(x=>x!==i);
+  $('m'+i).setAttribute('aria-pressed',on);
+  $('aside').textContent=on&&i===7?"Although alam naman nating hindi mawawala 'yan. HAHAHA!":'';
+  try{localStorage.setItem('ny27',JSON.stringify(done))}catch(e){}
+});
+
+/* moving between pages */
+const typed=$('typed'),words=typed.textContent.split(' ');
+typed.innerHTML=words.map((w,i)=>`<span style="animation-delay:${.3+i*.11}s">${w}</span>`).join(' ');
+function go(id){
+  all('main>section').forEach(s=>s.hidden=s.id!==id);
+  scrollTo(0,0);$(id).focus({preventScroll:true});
+  if(id==='wishes')reel.scrollLeft=0;
+  if(id!=='letter')stop();
+  const p=$(id).querySelector('.paper');cut(p);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;if(b.classList.contains('tile'))b.classList.add('seen');go(b.dataset.go)});
+
+/* music box: Auld Lang Syne, traditional */
+const tune='C4 1,F4 1.5,F4 .5,F4 1,A4 1,G4 1.5,F4 .5,G4 1,A4 1,F4 1.5,F4 .5,A4 1,C5 1,D5 3,D5 1,C5 1.5,A4 .5,A4 1,F4 1,G4 1.5,F4 .5,G4 1,A4 1,F4 1.5,D4 .5,D4 1,C4 1,F4 3,D5 1,C5 1.5,A4 .5,A4 1,F4 1,G4 1.5,F4 .5,G4 1,D5 1,C5 1.5,A4 .5,A4 1,C5 1,D5 3,D5 1,C5 1.5,A4 .5,A4 1,F4 1,G4 1.5,F4 .5,G4 1,A4 1,F4 1.5,D4 .5,D4 1,C4 1,F4 4'.split(',').map(n=>n.split(' '));
+const chords='F C F Bb F C Bb F F C F Bb F C Bb F'.split(' '),notes={C4:60,D4:62,F4:65,G4:67,A4:69,C5:72,D5:74},roots={F:[53,60,65],C:[48,55,64],Bb:[46,58,65]};
+let ac=null,timer=0;
+function pluck(m,t,v){[[1,v],[4,v*.22]].forEach(([k,g])=>{const o=ac.createOscillator(),a=ac.createGain();o.frequency.value=440*2**((m-69)/12)*k;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(g,t+.006);a.gain.exponentialRampToValueAtTime(.0001,t+(k>1?.5:2));o.connect(a).connect(ac.destination);o.start(t);o.stop(t+2.1)})}
+function round(){
+  const beat=.62;let t=ac.currentTime+.15;const t0=t+beat;
+  tune.forEach(([n,d])=>{pluck(notes[n]+12,t,.2);t+=d*beat});
+  chords.forEach((c,i)=>roots[c].forEach((m,k)=>pluck(m,t0+(i*4+k)*beat,.09)));
+  timer=setTimeout(round,(t-ac.currentTime)*1000);
+}
+function look(on){$('play').classList.toggle('on',on);$('play').setAttribute('aria-pressed',on);$('ps').textContent=on?'Playing now':'Tap to play';$('pi').setAttribute('d',on?'M41 40h6v20h-6zM53 40h6v20h-6z':'M44 39l17 11-17 11z')}
+function stop(){clearTimeout(timer);if(ac){ac.close().catch(()=>{});ac=null}look(false)}
+$('play').onclick=()=>{if(ac)return stop();try{ac=new (window.AudioContext||window.webkitAudioContext)();ac.resume();round();look(true)}catch(e){stop()}};
+}
+</script>
+</body>
+</html>
